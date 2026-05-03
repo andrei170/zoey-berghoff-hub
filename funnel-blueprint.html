@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Zoey · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Zoey Berghoff by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Zoey">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @zoeyberghoff by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Zoey · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Zoey Berghoff</h1>
+  </header>
+
+  
+<p>The end-to-end architecture for the Zoey Berghoff funnel after install. Builds on top of existing assets (RNR Mentorship, Off Grid podcast, newsletter). Adds the missing rungs: $97 starter, $2,497 cohort, automated email funnel.</p>
+<h2>1. Funnel diagram</h2>
+<pre><code>[ TikTok 134K ] [ Instagram 15K ] [ Podcast catalog ] [ Featured-in press ]
+                              |
+                              v
+            [ Lead magnet landing page (free) ]
+            [ 5-Star Stay Essentials + Market Selection cheat sheet ]
+                              |
+                              v
+                    [ Email captured ]
+                              |
+                              v
+       [ 7-email welcome flow ] - introduces the $97 starter
+                              |
+                              v
+            ----------------------------------
+            |                                |
+       Buyer flow                    Non-buyer flow
+            |                                |
+   [ $97 Starter Pack ]         [ 14-day nurture sequence ]
+            |                                |
+            v                                v
+   [ Post-purchase upsell ]     [ Cohort wait-list invite ]
+   [ 5-email sequence ]                      |
+            |                                |
+            v                                v
+   [ $2,497 Operator Cohort ] &lt;----- (joins from either path)
+            |
+            v
+   [ RNR Mentorship application ] (highest tier, hand-picked)
+</code></pre>
+<h2>2. Asset map (what gets built / lives where)</h2>
+<h3>Existing (do not touch)</h3>
+<ul>
+<li>zoeyberghoff.com homepage and brand pages</li>
+<li>Rooted in Rentals Mentorship application page (RNR is the high-tier capstone)</li>
+<li>"Off Grid with Zoey B" podcast (Buzzsprout + Apple + Spotify)</li>
+<li>Newsletter (whichever ESP is currently behind it)</li>
+<li>Free resources page (expense tracker, 5-Star Stay checklist)</li>
+<li>Featured-in archive</li>
+</ul>
+<h3>New assets to install (less than 7 days)</h3>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>URL pattern</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lead magnet landing page</td>
+<td>zoeyberghoff.com/start (or subdomain)</td>
+<td>Captures email from social bio link</td>
+</tr>
+<tr>
+<td>Starter pack landing page</td>
+<td>zoeyberghoff.com/starter-pack</td>
+<td>Sells the $97 product</td>
+</tr>
+<tr>
+<td>Starter pack thank-you page</td>
+<td>zoeyberghoff.com/welcome</td>
+<td>Post-purchase, sets expectation</td>
+</tr>
+<tr>
+<td>Mid-tier cohort sales page</td>
+<td>zoeyberghoff.com/cohort</td>
+<td>Sells $2,497 program</td>
+</tr>
+<tr>
+<td>Cohort thank-you page</td>
+<td>zoeyberghoff.com/cohort-welcome</td>
+<td>Post-application thank-you</td>
+</tr>
+</tbody>
+</table>
+<h3>Email sequences (fully drafted in <a href="email-sequence.html">email-sequence</a>)</h3>
+<ol>
+<li>7-email welcome (post-signup, all subscribers)</li>
+<li>14-day non-buyer nurture (no purchase after 7-email welcome)</li>
+<li>5-email post-purchase upsell ($97 buyers -&gt; cohort invite)</li>
+<li>4-email cohort wait-list nurture (cohort applicants pre-intake)</li>
+</ol>
+<h2>3. Tech stack</h2>
+<h3>Required</h3>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Recommended</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email service</td>
+<td>Beehiiv or ConvertKit</td>
+<td>Beehiiv if newsletter-first; ConvertKit if automation-heavy</td>
+</tr>
+<tr>
+<td>Checkout</td>
+<td>Stripe (direct) or ThriveCart</td>
+<td>Stripe for clean simple flow; ThriveCart if you want bumps + upsells in the checkout itself</td>
+</tr>
+<tr>
+<td>Hosting (lead magnet + starter)</td>
+<td>Webflow or Framer</td>
+<td>Match existing site stack</td>
+</tr>
+<tr>
+<td>Cohort delivery</td>
+<td>Skool or Circle</td>
+<td>Skool if simpler; Circle if community-first design matters</td>
+</tr>
+<tr>
+<td>Cohort live calls</td>
+<td>Zoom (with breakout rooms)</td>
+<td>Tested, simple, no surprise</td>
+</tr>
+<tr>
+<td>Tracking</td>
+<td>GA4 + Meta Pixel + TikTok Pixel</td>
+<td>All three from day one</td>
+</tr>
+<tr>
+<td>File delivery (PDFs / templates)</td>
+<td>Hosted via Stripe or via Notion-public-link</td>
+<td>Stripe-hosted is cleaner</td>
+</tr>
+</tbody>
+</table>
+<h3>Optional / nice-to-have</h3>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Recommended</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affiliate (RNR grad referrals)</td>
+<td>Rewardful or PartnerStack</td>
+<td>Can wait until post-launch</td>
+</tr>
+<tr>
+<td>SMS</td>
+<td>Klaviyo SMS or Postscript</td>
+<td>Optional. Email funnel converts fine without it.</td>
+</tr>
+<tr>
+<td>Survey / quiz</td>
+<td>Typeform or ScoreApp</td>
+<td>Optional layer for diagnostic funnel</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Phase plan (ship order)</h2>
+<h3>Phase One - Days 1-3 (revenue-live)</h3>
+<ul>
+<li>Lock brand colours from zoeyberghoff.com palette (warm wood / sage / off-white)</li>
+<li>Deploy Starter Pack landing page</li>
+<li>Stripe checkout configured at $97</li>
+<li>Welcome email #1 + thank-you page live</li>
+<li>Bio links updated on TikTok + Instagram</li>
+</ul>
+<p>Deliverable: a TikTok viewer can land, opt in (or buy), and get into the funnel within 3 days.</p>
+<h3>Phase Two - Days 4-7 (nurture-layer-live)</h3>
+<ul>
+<li>7-email welcome flow scheduled and live</li>
+<li>14-day non-buyer nurture flow scheduled and live</li>
+<li>5-email post-purchase upsell scheduled and live</li>
+<li>Lead magnet landing page deployed (separate from starter page)</li>
+<li>Newsletter signup form on zoeyberghoff.com swapped to lead-magnet-first capture</li>
+</ul>
+<p>Deliverable: every new signup is automatically nurtured. No manual broadcast required for the first 21 days post-signup.</p>
+<h3>Phase Three - Weeks 2-4 (mid-tier launch)</h3>
+<ul>
+<li>Cohort sales page deployed</li>
+<li>Cohort wait-list collection live (Typeform or native form)</li>
+<li>First cohort intake announced</li>
+<li>Cohort delivery platform (Skool / Circle) configured and seeded with starting modules</li>
+<li>Live call cadence locked (weekly Zoom + recordings)</li>
+</ul>
+<p>Deliverable: $2,497 cohort live, with a wait-list of 30-50 from the first 21 days of starter-pack buyers and email subscribers.</p>
+<h3>Phase Four - Month 2+ (paid-traffic + scale)</h3>
+<ul>
+<li>Pixel installed and firing on all funnel pages</li>
+<li>Top 10 organic TikTok reels boosted on Meta + TikTok Ads</li>
+<li>Retargeting campaign for landing page abandons</li>
+<li>Cold lookalike campaigns to starter-pack buyers</li>
+<li>Cohort backfill via paid traffic (target: $200-$300 CPA on $97 starter, $1,000-$1,500 on $2,497 cohort)</li>
+</ul>
+<h2>5. Ladder rules (which product belongs where)</h2>
+<p>The cleanest test for whether a product fits this ladder:</p>
+<ul>
+<li>$0 free resources: solve a single tactical problem (one checklist, one calculator)</li>
+<li>$97 starter pack: deliver one full system, no live access</li>
+<li>$2,497 cohort: live access to Zoey + curriculum + community, capped seats</li>
+<li>RNR Mentorship: hand-picked, longer engagement, deeper 1:1 access, application gate</li>
+</ul>
+<p>A product that violates two rules (e.g. a $497 mini-course with live access) collapses the ladder. Resist adding rungs for the sake of rungs.</p>
+<h2>6. Tracking + KPIs</h2>
+<p>By Day 30 post-install:</p>
+<ul>
+<li>Email signups per week (baseline before vs after)</li>
+<li>Welcome flow open / click-through rates</li>
+<li>Starter pack conversion rate (target: 1.5% on cold landing traffic, 3-5% on email-driven traffic)</li>
+<li>Newsletter -&gt; starter pack conversion (target: 8% in first 14 days)</li>
+<li>Cohort wait-list growth (target: 50-100 in first 30 days)</li>
+</ul>
+<p>By Day 90:</p>
+<ul>
+<li>Starter pack revenue (target: $15K-$25K/month run-rate)</li>
+<li>First cohort run (target: 20-25 paid seats)</li>
+<li>RNR Mentorship application volume change (target: 30-50% increase via cohort grad pipeline)</li>
+</ul>
+<h2>7. Operator load</h2>
+<p>After install, Zoey's recurring time commitment:</p>
+<ul>
+<li>1 weekly live call for cohort intake (60-90 min)</li>
+<li>1 newsletter per week (already doing)</li>
+<li>1 podcast episode per 2 weeks (already doing)</li>
+<li>Light async support in Skool / Circle (~30 min/day during cohort weeks)</li>
+</ul>
+<p>Total new time on top of current cadence: ~3-4 hours/week during cohort weeks. Off-cohort weeks: &lt;1 hour/week.</p>
+<p>This is intentional. The system runs on automation; Zoey runs on the live calls + content cadence she's already producing.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @zoeyberghoff</div>
+  </footer>
+</article>
+
+</body>
+</html>
